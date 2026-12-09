@@ -1,0 +1,2 @@
+old_url,new_url,status_code,match_type,priority,reason,clicks_12m,referring_domains,tested_status,tested_hops,tested_final_url,notes
+https://www.example.com/old-page/,https://www.example.com/new-page/,301,exact,high,URL restructure,1200,14,,,,example row: replace or delete

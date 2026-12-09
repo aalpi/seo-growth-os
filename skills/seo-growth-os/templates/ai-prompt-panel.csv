@@ -1,0 +1,2 @@
+prompt_id,market,language,funnel_stage,topic_cluster,prompt,engine,run_date,run_no,brand_mentioned,mention_position,our_urls_cited,competitors_mentioned,competitors_cited,sentiment,factual_errors,notes
+P001,US,en,discovery,example cluster,"What are the best [product category] brands?",Google AI Mode,2026-12-01,1,no,,,"Competitor A; Competitor B",competitor-a.example,neutral,,example row: replace or delete

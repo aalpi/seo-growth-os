@@ -1,0 +1,2 @@
+keyword,cluster,intent,funnel_stage,volume,volume_source,difficulty,serp_features,aio_present,current_rank,current_url,target_url,page_type,business_priority,target_position,cvr,value,action,notes
+example keyword,example cluster,commercial,consideration,1900,Keyword Planner,35,"shopping; PAA",yes,12,https://www.example.com/category/,https://www.example.com/category/,category,5,3,0.02,1500,optimize existing,example row: replace or delete

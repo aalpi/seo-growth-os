@@ -1,0 +1,2 @@
+url,query,impressions,position,ctr,expected_ctr,current_title,proposed_title,current_description,proposed_description,hypothesis,status,ship_date,check_date
+https://www.example.com/category/,example category,12000,4.2,0.031,0.063,Example Category | Brand,"Example Category: 240+ Models, Free Returns | Brand",Old description.,"Compare 240+ models with free returns and next-day delivery. Size guide and expert picks included.",Front-load the query and add proof (range and returns) to lift CTR at a stable position,draft,,

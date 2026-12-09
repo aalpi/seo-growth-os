@@ -1,0 +1,32 @@
+{
+  "name": "seo-growth-os",
+  "version": "1.2.0",
+  "description": "Evidence-based SEO and AI-search growth system: one skill, 17 playbooks, 7 standard-library Python tools, 14 templates and 7 specialist subagents for audits, technical SEO, CTR, content, AI visibility, forecasting and reporting.",
+  "author": {
+    "name": "SEO Growth OS contributors"
+  },
+  "homepage": "https://github.com/aalpi/seo-growth-os",
+  "repository": "https://github.com/aalpi/seo-growth-os",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "ai-search",
+    "geo",
+    "aeo",
+    "search-console",
+    "technical-seo",
+    "ctr",
+    "content-strategy",
+    "structured-data",
+    "digital-marketing"
+  ],
+  "agents": [
+    "./skills/seo-growth-os/roles/seo-ai-visibility-analyst.md",
+    "./skills/seo-growth-os/roles/seo-authority-strategist.md",
+    "./skills/seo-growth-os/roles/seo-content-strategist.md",
+    "./skills/seo-growth-os/roles/seo-data-analyst.md",
+    "./skills/seo-growth-os/roles/seo-quality-reviewer.md",
+    "./skills/seo-growth-os/roles/seo-serp-ctr-specialist.md",
+    "./skills/seo-growth-os/roles/seo-technical-auditor.md"
+  ]
+}

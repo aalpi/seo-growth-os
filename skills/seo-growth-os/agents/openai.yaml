@@ -1,0 +1,10 @@
+interface:
+  display_name: "SEO Growth OS"
+  short_description: "Enterprise SEO and AI-search growth system"
+  icon_small: "./assets/seo-growth-os.svg"
+  icon_large: "./assets/seo-growth-os.svg"
+  brand_color: "#0F766E"
+  default_prompt: "Use $seo-growth-os to audit our site and build a prioritized plan to grow non-branded clicks and CTR."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,17 @@
+{
+  "name": "seo-growth-os",
+  "owner": {
+    "name": "SEO Growth OS contributors"
+  },
+  "metadata": {
+    "description": "SEO Growth OS: an evidence-based SEO and AI-search growth system for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "seo-growth-os",
+      "source": "./",
+      "description": "Evidence-based SEO and AI-search growth system: one skill, 17 playbooks, 7 standard-library Python tools, 14 templates and 7 specialist subagents.",
+      "category": "marketing"
+    }
+  ]
+}
